@@ -61,5 +61,10 @@ namespace SmartHomeController
         }
 
 
+        public override string ToCsv()
+        {
+            return $"Thermostat, {base.ToCsv()}, {CurrentTemperature}, {TargetTemperature}"
+;       }
+
     }
 }
